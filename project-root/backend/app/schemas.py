@@ -192,3 +192,49 @@ class DashboardStats(BaseModel):
     total_users: int
     total_categories: int
     total_comments: int
+
+
+# ── Analytics (ETL) ───────────────────────────────────────────────────────────
+
+class AnalyticsArticleViewsRow(BaseModel):
+    model_config = {"from_attributes": True}
+    article_id: str
+    title: str
+    category: Optional[str] = None
+    author_name: str
+    view_count: int
+    rating_avg: Optional[float] = None
+    comment_count: int
+    bookmark_count: int
+    tags: Optional[str] = None
+
+
+class AnalyticsCategoryTrendRow(BaseModel):
+    model_config = {"from_attributes": True}
+    month_year: str
+    category: str
+    article_count: int
+    total_views: int
+    avg_views_per_article: Optional[float] = None
+    avg_rating: Optional[float] = None
+
+
+class AnalyticsKeywordStatsRow(BaseModel):
+    model_config = {"from_attributes": True}
+    keyword: str
+    frequency: int
+    category: Optional[str] = None
+    avg_views_for_keyword: Optional[float] = None
+
+
+class AnalyticsAuthorActivityRow(BaseModel):
+    model_config = {"from_attributes": True}
+    author_id: str
+    author_name: str
+    total_articles: int
+    published_count: int
+    total_views: int
+    avg_views_per_article: Optional[float] = None
+    avg_rating: Optional[float] = None
+    total_comments: int
+    total_bookmarks: int

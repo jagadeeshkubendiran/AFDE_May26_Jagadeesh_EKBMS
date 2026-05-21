@@ -10,6 +10,7 @@ import ArticleDetail from './pages/ArticleDetail'
 import ApprovalQueue from './pages/ApprovalQueue'
 import CategoryManagement from './pages/CategoryManagement'
 import UserManagement from './pages/UserManagement'
+import Analytics from './pages/Analytics'
 
 function ProtectedRoute({ children, roles }) {
   const { user, loading } = useAuth()
@@ -43,6 +44,7 @@ export default function App() {
             <Route path="approval" element={<ProtectedRoute roles={["admin", "reviewer"]}><ApprovalQueue /></ProtectedRoute>} />
             <Route path="categories" element={<ProtectedRoute roles={["admin"]}><CategoryManagement /></ProtectedRoute>} />
             <Route path="users" element={<ProtectedRoute roles={["admin"]}><UserManagement /></ProtectedRoute>} />
+            <Route path="analytics" element={<ProtectedRoute roles={["admin", "reviewer"]}><Analytics /></ProtectedRoute>} />
           </Route>
         </Routes>
       </BrowserRouter>

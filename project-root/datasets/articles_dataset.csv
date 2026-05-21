@@ -1,0 +1,151 @@
+article_id,title,category,tags,author_name,author_id,status,view_count,rating_avg,comment_count,created_date,published_date,month_year,search_keywords,bookmark_count
+ART-2024-0001,Getting Started with our Platform,Getting Started,"tutorial,recovery",Bob Smith,AUTH-002,published,210,2.2,4,2024-11-09,2024-11-14,2024-11,"compliance,optimization",12
+ART-2024-0002,Two-Factor Authentication Setup,Account Management,"tutorial,guide,performance",Alice Johnson,AUTH-001,archived,10,3.6,1,2024-11-30,2024-12-30,2024-11,"password,optimization",1
+ART-2024-0003,Webhook Integration,API Documentation,"best-practice,guide,troubleshooting,security",Carol White,AUTH-003,draft,10,3.6,1,2024-09-27,2024-10-27,2024-09,integration,1
+ART-2024-0004,Data Management Guide,Best Practices,"setup,password,best-practice,backup",Alice Johnson,AUTH-001,published,10,3.9,1,2024-01-05,2024-01-08,2024-01,performance,1
+ART-2024-0005,Data Management Guide,Best Practices,"integration,troubleshooting,recovery",Emma Davis,AUTH-005,published,710,4.2,5,2024-12-07,2024-12-13,2024-12,"tutorial,performance,setup",42
+ART-2024-0006,Error Code Reference,Troubleshooting,"backup,integration",Emma Davis,AUTH-005,published,10,4.9,3,2024-10-10,2024-10-14,2024-10,"password,optimization,integration",0
+ART-2024-0007,Getting Started with our Platform,Getting Started,"backup,integration,compliance,security",Bob Smith,AUTH-002,published,10,3.5,1,2024-06-02,2024-06-05,2024-06,"guide,optimization,api",1
+ART-2024-0008,Getting Started with our Platform,Getting Started,"guide,setup",Emma Davis,AUTH-005,approved,110,3.0,3,2024-12-05,2025-01-04,2024-12,account,18
+ART-2024-0009,Load Balancing,Performance Optimization,"backup,setup,guide",Bob Smith,AUTH-002,published,10,4.4,6,2024-02-23,2024-02-27,2024-02,security,0
+ART-2024-0010,Managing User Accounts,Account Management,"performance,tutorial,integration,troubleshooting",Alice Johnson,AUTH-001,draft,10,2.8,2,2024-03-09,2024-04-08,2024-03,"integration,password",1
+ART-2024-0011,Two-Factor Authentication Setup,Account Management,"tutorial,api,backup,troubleshooting",Alice Johnson,AUTH-001,published,10,3.3,5,2024-05-15,2024-05-21,2024-05,setup,1
+ART-2024-0012,Getting Started with our Platform,Getting Started,"tutorial,backup,integration",Alice Johnson,AUTH-001,archived,10,2.2,2,2024-02-29,2024-03-30,2024-02,"account,api,integration",1
+ART-2024-0013,Optimization Tips,Best Practices,"guide,best-practice,setup",Bob Smith,AUTH-002,draft,10,2.1,1,2024-02-24,2024-03-25,2024-02,"optimization,backup",0
+ART-2024-0014,Workflow Best Practices,Best Practices,"backup,setup",Alice Johnson,AUTH-001,published,10,4.9,7,2024-10-10,2024-10-13,2024-10,"troubleshooting,api,performance",0
+ART-2024-0015,Account Recovery Guide,Account Management,"password,backup,troubleshooting",Alice Johnson,AUTH-001,published,10,4.5,8,2024-03-20,2024-03-25,2024-03,"backup,account,api",1
+ART-2024-0016,Security Best Practices,Best Practices,"account,setup,compliance,backup",Carol White,AUTH-003,published,110,4.1,0,2024-05-19,2024-05-21,2024-05,"password,compliance,integration",5
+ART-2024-0017,Load Balancing,Performance Optimization,"guide,backup,performance",Alice Johnson,AUTH-001,published,10,3.2,3,2024-05-24,2024-05-26,2024-05,"api,guide,security",1
+ART-2024-0018,Optimization Tips,Best Practices,"performance,guide,password,setup",Emma Davis,AUTH-005,published,10,2.5,6,2024-11-05,2024-11-09,2024-11,"tutorial,setup,integration",1
+ART-2024-0019,Webhook Setup,Integration Guides,"setup,tutorial,account",Bob Smith,AUTH-002,published,10,2.5,1,2024-04-17,2024-04-23,2024-04,"setup,compliance",1
+ART-2024-0020,Rate Limiting,API Documentation,"security,backup,troubleshooting",Carol White,AUTH-003,published,10,2.8,9,2024-06-24,2024-06-28,2024-06,"password,optimization",1
+ART-2024-0021,Two-Factor Authentication Setup,Account Management,"guide,security",David Brown,AUTH-004,published,10,3.6,3,2024-04-14,2024-04-20,2024-04,"troubleshooting,optimization",1
+ART-2024-0022,Solving Common Issues,Troubleshooting,"troubleshooting,guide",Bob Smith,AUTH-002,published,10,4.1,3,2024-12-17,2024-12-23,2024-12,"security,api",1
+ART-2024-0023,Caching Strategies,Performance Optimization,"account,optimization,recovery,integration",Emma Davis,AUTH-005,published,10,4.0,6,2024-11-20,2024-11-22,2024-11,"setup,password",1
+ART-2024-0024,Compliance Guide,Security,"compliance,security",Bob Smith,AUTH-002,published,10,2.8,2,2024-05-15,2024-05-20,2024-05,"password,optimization",1
+ART-2024-0025,Authentication Guide,API Documentation,"guide,integration,compliance,recovery",Emma Davis,AUTH-005,published,10,4.9,0,2024-09-15,2024-09-20,2024-09,optimization,1
+ART-2024-0026,Performance Troubleshooting,Troubleshooting,"account,security,guide",Emma Davis,AUTH-005,draft,10,4.2,4,2024-09-07,2024-10-07,2024-09,"performance,security,compliance",1
+ART-2024-0027,Optimization Tips,Best Practices,"password,compliance,best-practice",David Brown,AUTH-004,published,10,3.7,0,2024-05-08,2024-05-11,2024-05,"setup,account",1
+ART-2024-0028,Compliance Guide,Security,"integration,password,performance",Bob Smith,AUTH-002,published,10,3.8,3,2024-01-27,2024-01-31,2024-01,"setup,password,recovery",1
+ART-2024-0029,Welcome Guide,Getting Started,"optimization,security,account,recovery",David Brown,AUTH-004,published,210,3.3,5,2024-02-17,2024-02-22,2024-02,"setup,performance,best-practice",34
+ART-2024-0030,Getting Started with our Platform,Getting Started,"guide,password,setup,compliance",David Brown,AUTH-004,published,10,2.7,5,2024-11-20,2024-11-27,2024-11,tutorial,1
+ART-2024-0031,Database Optimization,Performance Optimization,"recovery,api,performance,best-practice",Bob Smith,AUTH-002,published,10,3.1,4,2024-08-04,2024-08-05,2024-08,recovery,1
+ART-2024-0032,Quick Start Tutorial,Getting Started,"setup,recovery,troubleshooting,api",Alice Johnson,AUTH-001,published,10,4.3,1,2024-05-21,2024-05-24,2024-05,"security,guide,account",1
+ART-2024-0033,Data Encryption,Security,"best-practice,integration,guide",Alice Johnson,AUTH-001,published,210,2.0,1,2024-01-23,2024-01-26,2024-01,troubleshooting,18
+ART-2024-0034,Data Encryption,Security,"api,guide,performance,recovery",David Brown,AUTH-004,approved,110,2.3,1,2024-01-02,2024-02-01,2024-01,"recovery,account",7
+ART-2024-0035,API Reference,API Documentation,"performance,backup",Carol White,AUTH-003,archived,10,2.1,2,2024-06-19,2024-07-19,2024-06,optimization,1
+ART-2024-0036,Managing User Accounts,Account Management,"recovery,setup",David Brown,AUTH-004,draft,10,2.1,3,2024-03-07,2024-04-06,2024-03,account,0
+ART-2024-0037,SSO Configuration,Integration Guides,"setup,guide,optimization,password",David Brown,AUTH-004,published,110,4.6,1,2024-11-22,2024-11-24,2024-11,tutorial,10
+ART-2024-0038,Getting Started with our Platform,Getting Started,"setup,account",David Brown,AUTH-004,published,10,4.1,1,2024-05-14,2024-05-18,2024-05,performance,0
+ART-2024-0039,Performance Tuning,Performance Optimization,"password,account,security,api",Alice Johnson,AUTH-001,published,10,3.4,1,2024-03-23,2024-03-30,2024-03,"security,account",0
+ART-2024-0040,Getting Started with our Platform,Getting Started,"backup,performance,integration",Alice Johnson,AUTH-001,published,10,2.3,2,2024-08-14,2024-08-19,2024-08,"security,account",0
+ART-2024-0041,Webhook Integration,API Documentation,"security,setup,guide",Alice Johnson,AUTH-001,published,10,3.5,3,2024-10-09,2024-10-14,2024-10,"api,troubleshooting,password",1
+ART-2024-0042,Security Overview,Security,"guide,backup,integration,password",David Brown,AUTH-004,published,210,3.4,2,2024-12-27,2025-01-02,2024-12,"password,integration,compliance",23
+ART-2024-0043,Workflow Best Practices,Best Practices,"setup,guide,recovery,optimization",Carol White,AUTH-003,published,210,2.5,2,2024-08-06,2024-08-09,2024-08,"troubleshooting,performance",22
+ART-2024-0044,Quick Start Tutorial,Getting Started,"optimization,recovery,setup,api",Alice Johnson,AUTH-001,approved,10,3.3,3,2024-10-14,2024-11-13,2024-10,integration,1
+ART-2024-0045,Account Recovery Guide,Account Management,"troubleshooting,setup",Bob Smith,AUTH-002,published,10,3.2,2,2024-01-05,2024-01-09,2024-01,"setup,performance,security",0
+ART-2024-0046,Data Management Guide,Best Practices,"account,guide,best-practice,password",Bob Smith,AUTH-002,published,10,3.8,4,2024-02-27,2024-03-02,2024-02,"recovery,compliance,optimization",1
+ART-2024-0047,Authentication Guide,API Documentation,"account,recovery",Bob Smith,AUTH-002,published,10,3.9,4,2024-02-08,2024-02-12,2024-02,"guide,integration,optimization",1
+ART-2024-0048,Getting Started with our Platform,Getting Started,"performance,backup,best-practice",Emma Davis,AUTH-005,published,210,2.1,1,2024-12-19,2024-12-25,2024-12,security,13
+ART-2024-0049,Optimization Tips,Best Practices,"integration,password,best-practice",David Brown,AUTH-004,published,110,3.1,2,2024-03-17,2024-03-19,2024-03,"compliance,api",12
+ART-2024-0050,Quick Start Tutorial,Getting Started,"guide,backup,api,best-practice",Bob Smith,AUTH-002,published,110,3.9,1,2024-10-06,2024-10-11,2024-10,"optimization,password",20
+ART-2024-0051,Database Optimization,Performance Optimization,"troubleshooting,integration,compliance,password",David Brown,AUTH-004,archived,10,3.5,2,2024-01-19,2024-02-18,2024-01,"backup,integration",1
+ART-2024-0052,Webhook Integration,API Documentation,"security,api,backup,tutorial",Bob Smith,AUTH-002,draft,10,4.6,3,2024-07-08,2024-08-07,2024-07,best-practice,1
+ART-2024-0053,Third-party Integration,Integration Guides,"guide,security,password,setup",Carol White,AUTH-003,approved,10,4.0,2,2024-10-25,2024-11-24,2024-10,tutorial,1
+ART-2024-0054,Data Encryption,Security,"compliance,best-practice,performance,recovery",David Brown,AUTH-004,approved,210,2.5,4,2024-10-09,2024-11-08,2024-10,"account,password,best-practice",15
+ART-2024-0055,FAQ,Troubleshooting,"recovery,optimization",Bob Smith,AUTH-002,published,10,2.2,3,2024-03-16,2024-03-20,2024-03,"performance,optimization",1
+ART-2024-0056,Data Encryption,Security,"performance,security,recovery",Alice Johnson,AUTH-001,approved,10,3.9,4,2024-08-08,2024-09-07,2024-08,"troubleshooting,backup,tutorial",0
+ART-2024-0057,Compliance Guide,Security,"integration,troubleshooting",David Brown,AUTH-004,published,10,2.1,1,2024-03-06,2024-03-13,2024-03,"performance,troubleshooting",1
+ART-2024-0058,Data Management Guide,Best Practices,"integration,guide,account,performance",Emma Davis,AUTH-005,published,10,3.8,1,2024-01-22,2024-01-29,2024-01,"integration,troubleshooting",1
+ART-2024-0059,Authentication Guide,API Documentation,"optimization,compliance,integration",Alice Johnson,AUTH-001,published,10,4.8,1,2024-06-06,2024-06-12,2024-06,"api,password,recovery",1
+ART-2024-0060,Welcome Guide,Getting Started,"integration,tutorial",Alice Johnson,AUTH-001,published,10,3.7,2,2024-07-05,2024-07-07,2024-07,"password,compliance,optimization",1
+ART-2024-0061,Performance Troubleshooting,Troubleshooting,"tutorial,best-practice,optimization",Emma Davis,AUTH-005,published,10,3.2,2,2024-01-21,2024-01-27,2024-01,"best-practice,recovery,troubleshooting",0
+ART-2024-0062,Security Best Practices,Best Practices,"compliance,account",Alice Johnson,AUTH-001,published,10,3.9,5,2024-07-02,2024-07-03,2024-07,"compliance,setup,api",0
+ART-2024-0063,Solving Common Issues,Troubleshooting,"api,backup,integration",Alice Johnson,AUTH-001,draft,10,3.4,5,2024-04-17,2024-05-17,2024-04,"best-practice,setup",0
+ART-2024-0064,SSO Configuration,Integration Guides,"optimization,api,recovery",Bob Smith,AUTH-002,published,10,3.6,2,2024-12-15,2024-12-18,2024-12,"tutorial,compliance",0
+ART-2024-0065,Caching Strategies,Performance Optimization,"security,integration,password,tutorial",Bob Smith,AUTH-002,published,10,4.8,2,2024-05-07,2024-05-12,2024-05,"api,best-practice",1
+ART-2024-0066,Webhook Integration,API Documentation,"tutorial,password,recovery",David Brown,AUTH-004,published,10,3.2,3,2024-12-07,2024-12-13,2024-12,"password,tutorial,api",1
+ART-2024-0067,Optimization Tips,Best Practices,"compliance,troubleshooting,security",David Brown,AUTH-004,published,10,4.9,2,2024-02-22,2024-02-28,2024-02,"optimization,guide",0
+ART-2024-0068,Security Overview,Security,"compliance,troubleshooting,integration,api",David Brown,AUTH-004,draft,10,4.7,1,2024-06-30,2024-07-30,2024-06,"account,optimization",1
+ART-2024-0069,Two-Factor Authentication Setup,Account Management,"setup,troubleshooting",Bob Smith,AUTH-002,published,10,2.6,2,2024-10-13,2024-10-18,2024-10,"password,best-practice",1
+ART-2024-0070,Data Management Guide,Best Practices,"performance,recovery,integration",David Brown,AUTH-004,archived,110,2.2,5,2024-07-27,2024-08-26,2024-07,password,20
+ART-2024-0071,Two-Factor Authentication Setup,Account Management,"integration,recovery,security,setup",Alice Johnson,AUTH-001,draft,10,2.3,5,2024-11-13,2024-12-13,2024-11,"password,backup",1
+ART-2024-0072,Compliance Guide,Security,"troubleshooting,account,guide",Bob Smith,AUTH-002,published,10,2.1,3,2024-03-20,2024-03-23,2024-03,"tutorial,recovery,account",0
+ART-2024-0073,Database Optimization,Performance Optimization,"best-practice,backup,integration",David Brown,AUTH-004,published,10,2.3,4,2024-05-01,2024-05-02,2024-05,"security,performance,troubleshooting",1
+ART-2024-0074,Rate Limiting,API Documentation,"security,optimization",Alice Johnson,AUTH-001,draft,10,4.0,1,2024-03-24,2024-04-23,2024-03,"tutorial,optimization,password",1
+ART-2024-0075,Quick Start Tutorial,Getting Started,"recovery,setup,backup,account",David Brown,AUTH-004,draft,10,2.2,3,2024-03-31,2024-04-30,2024-03,"tutorial,compliance",1
+ART-2024-0076,Data Management Guide,Best Practices,"troubleshooting,security,best-practice",Carol White,AUTH-003,draft,10,3.0,4,2024-07-30,2024-08-29,2024-07,"recovery,api,backup",0
+ART-2024-0077,Password Policy,Security,"password,setup,best-practice",David Brown,AUTH-004,draft,510,4.5,3,2024-01-13,2024-02-12,2024-01,guide,87
+ART-2024-0078,Data Management Guide,Best Practices,"password,optimization,account",Carol White,AUTH-003,published,10,2.1,3,2024-04-01,2024-04-08,2024-04,"guide,tutorial,password",0
+ART-2024-0079,Webhook Setup,Integration Guides,"best-practice,backup,guide",David Brown,AUTH-004,published,210,4.4,3,2024-06-19,2024-06-26,2024-06,"troubleshooting,setup,account",17
+ART-2024-0080,Performance Tuning,Performance Optimization,"backup,guide,api,integration",Emma Davis,AUTH-005,published,10,2.8,3,2024-07-29,2024-07-31,2024-07,"integration,setup,password",1
+ART-2024-0081,SSO Configuration,Integration Guides,"setup,integration,troubleshooting",David Brown,AUTH-004,approved,110,2.4,5,2024-12-08,2025-01-07,2024-12,"compliance,troubleshooting",15
+ART-2024-0082,Solving Common Issues,Troubleshooting,"api,setup",Bob Smith,AUTH-002,published,10,4.1,3,2024-05-07,2024-05-13,2024-05,"password,recovery",1
+ART-2024-0083,API Reference,API Documentation,"troubleshooting,backup,account,password",Bob Smith,AUTH-002,published,10,3.9,5,2024-05-16,2024-05-19,2024-05,"performance,setup",0
+ART-2024-0084,FAQ,Troubleshooting,"recovery,best-practice,api",Carol White,AUTH-003,published,10,4.6,2,2024-03-22,2024-03-24,2024-03,"compliance,troubleshooting",1
+ART-2024-0085,Optimization Tips,Best Practices,"best-practice,recovery,troubleshooting",Bob Smith,AUTH-002,published,10,4.2,2,2024-12-25,2025-01-01,2024-12,"performance,optimization,compliance",0
+ART-2024-0086,API Reference,API Documentation,"compliance,security,guide",Alice Johnson,AUTH-001,published,10,4.4,5,2024-02-25,2024-02-27,2024-02,"security,performance,optimization",0
+ART-2024-0087,Performance Tuning,Performance Optimization,"guide,compliance,performance,recovery",Emma Davis,AUTH-005,draft,10,2.8,3,2024-07-14,2024-08-13,2024-07,"guide,security,account",1
+ART-2024-0088,Performance Tuning,Performance Optimization,"integration,compliance,account,best-practice",Emma Davis,AUTH-005,published,10,2.5,3,2024-01-20,2024-01-22,2024-01,"backup,recovery",1
+ART-2024-0089,Compliance Guide,Security,"integration,tutorial,compliance,troubleshooting",Alice Johnson,AUTH-001,approved,10,4.3,3,2024-08-28,2024-09-27,2024-08,"best-practice,tutorial",1
+ART-2024-0090,Optimization Tips,Best Practices,"api,integration,tutorial,setup",Carol White,AUTH-003,published,10,4.4,6,2024-04-23,2024-04-24,2024-04,"security,account",1
+ART-2024-0091,Solving Common Issues,Troubleshooting,"setup,performance,api,best-practice",Alice Johnson,AUTH-001,published,310,5.0,6,2024-04-12,2024-04-13,2024-04,performance,45
+ART-2024-0092,API Integration,Integration Guides,"security,tutorial,backup",Alice Johnson,AUTH-001,draft,310,3.2,3,2024-08-23,2024-09-22,2024-08,"api,password,account",41
+ART-2024-0093,First Steps,Getting Started,"backup,recovery,api",Emma Davis,AUTH-005,draft,210,3.1,5,2024-06-28,2024-07-28,2024-06,"optimization,security,password",13
+ART-2024-0094,Managing User Accounts,Account Management,"optimization,recovery,best-practice",David Brown,AUTH-004,published,10,4.3,2,2024-06-05,2024-06-07,2024-06,"troubleshooting,setup,api",1
+ART-2024-0095,Getting Started with our Platform,Getting Started,"integration,security",Emma Davis,AUTH-005,draft,10,3.0,4,2024-04-26,2024-05-26,2024-04,"integration,tutorial",1
+ART-2024-0096,Solving Common Issues,Troubleshooting,"troubleshooting,performance",Emma Davis,AUTH-005,published,210,4.8,3,2024-04-24,2024-04-28,2024-04,tutorial,18
+ART-2024-0097,Error Code Reference,Troubleshooting,"compliance,password,integration",Bob Smith,AUTH-002,published,10,4.6,2,2024-01-13,2024-01-18,2024-01,"backup,tutorial",1
+ART-2024-0098,Database Optimization,Performance Optimization,"troubleshooting,integration",Alice Johnson,AUTH-001,published,410,3.3,4,2024-12-03,2024-12-10,2024-12,"performance,password,security",50
+ART-2024-0099,Quick Start Tutorial,Getting Started,"backup,account",Emma Davis,AUTH-005,published,410,4.3,1,2024-04-08,2024-04-15,2024-04,account,25
+ART-2024-0100,Load Balancing,Performance Optimization,"compliance,optimization,account",Alice Johnson,AUTH-001,published,110,4.3,3,2024-07-23,2024-07-24,2024-07,"security,optimization,password",9
+ART-2024-0101,Caching Strategies,Performance Optimization,"integration,recovery",Bob Smith,AUTH-002,published,10,2.3,1,2024-06-17,2024-06-21,2024-06,"integration,optimization",1
+ART-2024-0102,Third-party Integration,Integration Guides,"tutorial,performance,backup",Alice Johnson,AUTH-001,published,10,4.7,3,2024-05-22,2024-05-26,2024-05,"integration,performance",0
+ART-2024-0103,Authentication Guide,API Documentation,"optimization,password,tutorial",Emma Davis,AUTH-005,published,110,3.5,3,2024-02-05,2024-02-11,2024-02,"api,guide",19
+ART-2024-0104,Two-Factor Authentication Setup,Account Management,"compliance,troubleshooting,api,tutorial",Alice Johnson,AUTH-001,published,10,4.5,1,2024-05-22,2024-05-27,2024-05,recovery,1
+ART-2024-0105,Welcome Guide,Getting Started,"backup,recovery,integration,troubleshooting",Bob Smith,AUTH-002,approved,10,3.0,2,2024-06-28,2024-07-28,2024-06,"password,tutorial,api",1
+ART-2024-0106,API Reference,API Documentation,"performance,password",David Brown,AUTH-004,published,10,4.7,4,2024-11-24,2024-11-26,2024-11,guide,1
+ART-2024-0107,Password Policy,Security,"optimization,best-practice",Alice Johnson,AUTH-001,published,210,3.2,2,2024-09-17,2024-09-23,2024-09,"optimization,performance,integration",36
+ART-2024-0108,Getting Started with our Platform,Getting Started,"setup,backup,password",Emma Davis,AUTH-005,draft,10,2.0,5,2024-07-23,2024-08-22,2024-07,"optimization,guide,security",1
+ART-2024-0109,Webhook Integration,API Documentation,"password,recovery,optimization",Bob Smith,AUTH-002,published,10,4.7,0,2024-12-13,2024-12-19,2024-12,api,1
+ART-2024-0110,Caching Strategies,Performance Optimization,"compliance,password,integration,account",Emma Davis,AUTH-005,published,10,2.3,3,2024-10-01,2024-10-05,2024-10,"security,best-practice,setup",1
+ART-2024-0111,Solving Common Issues,Troubleshooting,"guide,security,compliance,tutorial",Emma Davis,AUTH-005,published,10,3.0,2,2024-06-18,2024-06-22,2024-06,"setup,recovery",0
+ART-2024-0112,API Integration,Integration Guides,"guide,tutorial",Alice Johnson,AUTH-001,published,910,4.9,0,2024-01-15,2024-01-19,2024-01,recovery,165
+ART-2024-0113,How to Reset Your Password,Account Management,"api,account,setup",Emma Davis,AUTH-005,approved,10,4.9,2,2024-02-29,2024-03-30,2024-02,"guide,tutorial",1
+ART-2024-0114,Rate Limiting,API Documentation,"api,performance,optimization,account",Alice Johnson,AUTH-001,draft,10,3.7,2,2024-05-13,2024-06-12,2024-05,security,1
+ART-2024-0115,Solving Common Issues,Troubleshooting,"account,password",David Brown,AUTH-004,published,110,3.9,4,2024-04-01,2024-04-03,2024-04,"backup,api",19
+ART-2024-0116,Welcome Guide,Getting Started,"compliance,api,performance,optimization",Emma Davis,AUTH-005,approved,10,3.3,2,2024-10-24,2024-11-23,2024-10,account,1
+ART-2024-0117,Rate Limiting,API Documentation,"integration,performance",Emma Davis,AUTH-005,draft,10,2.9,1,2024-05-15,2024-06-14,2024-05,"troubleshooting,backup",1
+ART-2024-0118,Data Management Guide,Best Practices,"setup,integration",Emma Davis,AUTH-005,published,10,3.0,1,2024-01-20,2024-01-22,2024-01,troubleshooting,1
+ART-2024-0119,FAQ,Troubleshooting,"guide,integration,best-practice,optimization",Carol White,AUTH-003,approved,10,4.0,0,2024-02-25,2024-03-26,2024-02,"compliance,optimization,recovery",1
+ART-2024-0120,Security Overview,Security,"best-practice,recovery",Carol White,AUTH-003,published,10,4.3,2,2024-11-01,2024-11-07,2024-11,"password,api",1
+ART-2024-0121,FAQ,Troubleshooting,"best-practice,guide,optimization",Bob Smith,AUTH-002,draft,110,4.4,4,2024-08-10,2024-09-09,2024-08,"security,api,best-practice",15
+ART-2024-0122,How to Reset Your Password,Account Management,"account,password,integration,tutorial",Carol White,AUTH-003,approved,110,4.4,3,2024-06-25,2024-07-25,2024-06,"best-practice,password",17
+ART-2024-0123,Data Encryption,Security,"guide,optimization,api,backup",Bob Smith,AUTH-002,published,110,2.3,5,2024-06-09,2024-06-15,2024-06,"performance,api",8
+ART-2024-0124,SSO Configuration,Integration Guides,"integration,compliance,guide",Carol White,AUTH-003,published,210,3.5,5,2024-08-11,2024-08-12,2024-08,"api,backup,optimization",38
+ART-2024-0125,How to Reset Your Password,Account Management,"api,compliance",David Brown,AUTH-004,published,10,2.2,3,2024-11-06,2024-11-13,2024-11,"guide,password",1
+ART-2024-0126,Getting Started with our Platform,Getting Started,"password,setup,api",Bob Smith,AUTH-002,published,10,3.6,4,2024-09-18,2024-09-25,2024-09,"security,tutorial",0
+ART-2024-0127,Password Policy,Security,"tutorial,performance,guide,backup",Carol White,AUTH-003,draft,110,3.3,1,2024-02-29,2024-03-30,2024-02,recovery,19
+ART-2024-0128,Webhook Integration,API Documentation,"security,compliance,optimization",David Brown,AUTH-004,approved,10,4.7,3,2024-07-16,2024-08-15,2024-07,"integration,compliance,backup",0
+ART-2024-0129,Optimization Tips,Best Practices,"guide,security,performance",Carol White,AUTH-003,published,10,3.1,4,2024-10-22,2024-10-29,2024-10,"password,api",1
+ART-2024-0130,Account Recovery Guide,Account Management,"recovery,backup,security,performance",Alice Johnson,AUTH-001,published,110,2.4,4,2024-04-07,2024-04-08,2024-04,setup,17
+ART-2024-0131,Optimization Tips,Best Practices,"integration,compliance,guide,setup",Alice Johnson,AUTH-001,published,210,2.4,3,2024-05-10,2024-05-17,2024-05,"performance,api",15
+ART-2024-0132,Quick Start Tutorial,Getting Started,"recovery,tutorial,setup,optimization",David Brown,AUTH-004,published,10,4.3,2,2024-01-23,2024-01-27,2024-01,"password,api,guide",1
+ART-2024-0133,Getting Started with our Platform,Getting Started,"performance,guide",Emma Davis,AUTH-005,published,10,3.9,2,2024-12-28,2024-12-30,2024-12,"tutorial,setup,best-practice",1
+ART-2024-0134,SSO Configuration,Integration Guides,"recovery,backup,best-practice,optimization",Emma Davis,AUTH-005,published,10,2.3,3,2024-08-11,2024-08-13,2024-08,password,1
+ART-2024-0135,Getting Started with our Platform,Getting Started,"compliance,account,optimization,password",Alice Johnson,AUTH-001,approved,10,2.3,3,2024-01-01,2024-01-31,2024-01,"optimization,password,troubleshooting",0
+ART-2024-0136,FAQ,Troubleshooting,"optimization,security,guide,integration",Alice Johnson,AUTH-001,published,10,4.1,4,2024-09-23,2024-09-30,2024-09,"setup,recovery,tutorial",0
+ART-2024-0137,FAQ,Troubleshooting,"performance,tutorial",Emma Davis,AUTH-005,published,10,2.2,0,2024-10-02,2024-10-08,2024-10,"backup,compliance",1
+ART-2024-0138,API Integration,Integration Guides,"account,password,guide,tutorial",Bob Smith,AUTH-002,draft,10,4.5,2,2024-12-17,2025-01-16,2024-12,"compliance,account,setup",1
+ART-2024-0139,Solving Common Issues,Troubleshooting,"api,account,setup,compliance",Emma Davis,AUTH-005,published,10,4.1,4,2024-12-09,2024-12-14,2024-12,account,1
+ART-2024-0140,Rate Limiting,API Documentation,"best-practice,tutorial,troubleshooting,recovery",Carol White,AUTH-003,archived,10,2.2,2,2024-04-10,2024-05-10,2024-04,"setup,account",0
+ART-2024-0141,Database Optimization,Performance Optimization,"compliance,account,guide",Bob Smith,AUTH-002,archived,10,2.3,4,2024-07-05,2024-08-04,2024-07,"account,recovery,compliance",1
+ART-2024-0142,Optimization Tips,Best Practices,"recovery,guide,backup",Carol White,AUTH-003,published,10,5.0,3,2024-08-08,2024-08-12,2024-08,"password,account,recovery",1
+ART-2024-0143,Data Management Guide,Best Practices,"recovery,password,integration",Alice Johnson,AUTH-001,published,110,3.1,2,2024-02-05,2024-02-06,2024-02,"integration,best-practice,recovery",18
+ART-2024-0144,Webhook Integration,API Documentation,"account,recovery",Bob Smith,AUTH-002,published,10,3.1,3,2024-12-06,2024-12-11,2024-12,"recovery,performance,integration",0
+ART-2024-0145,Load Balancing,Performance Optimization,"compliance,optimization",Carol White,AUTH-003,published,10,4.4,7,2024-06-18,2024-06-20,2024-06,"best-practice,performance,optimization",1
+ART-2024-0146,Security Overview,Security,"optimization,api,recovery,troubleshooting",Carol White,AUTH-003,published,10,4.8,3,2024-11-15,2024-11-22,2024-11,"performance,tutorial,optimization",1
+ART-2024-0147,SSO Configuration,Integration Guides,"password,recovery,api",Bob Smith,AUTH-002,published,110,5.0,5,2024-06-09,2024-06-10,2024-06,"account,integration",21
+ART-2024-0148,Webhook Setup,Integration Guides,"guide,troubleshooting",David Brown,AUTH-004,published,10,4.3,8,2024-12-05,2024-12-09,2024-12,integration,1
+ART-2024-0149,First Steps,Getting Started,"integration,tutorial",Emma Davis,AUTH-005,published,10,3.1,1,2024-03-04,2024-03-06,2024-03,"optimization,guide",1
+ART-2024-0150,Data Management Guide,Best Practices,"backup,optimization,guide,performance",Carol White,AUTH-003,published,10,2.3,2,2024-06-02,2024-06-09,2024-06,"performance,security",1

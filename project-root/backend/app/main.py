@@ -2,7 +2,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from .database import engine
 from . import models
-from .routers import auth, articles, categories, users, dashboard, comments, attachments
+from .routers import auth, articles, categories, users, dashboard, comments, attachments, analytics
 from .auth import hash_password
 from sqlalchemy.orm import Session
 from .database import SessionLocal
@@ -11,7 +11,7 @@ models.Base.metadata.create_all(bind=engine)
 
 app = FastAPI(
     title="Enterprise Knowledge Base Management System",
-    description="EKBMS API — Phase 1",
+    description="EKBMS API — Phase 1 & Phase 2 (ETL Analytics)",
     version="1.0.0",
 )
 
@@ -30,6 +30,7 @@ app.include_router(users.router)
 app.include_router(dashboard.router)
 app.include_router(comments.router)
 app.include_router(attachments.router)
+app.include_router(analytics.router)
 
 
 def seed():

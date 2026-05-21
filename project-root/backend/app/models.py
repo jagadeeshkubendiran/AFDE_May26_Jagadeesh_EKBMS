@@ -104,3 +104,55 @@ class Bookmark(Base):
 
     article = relationship("Article", back_populates="bookmarks")
     user = relationship("User", back_populates="bookmarks")
+
+
+class AnalyticsArticleViews(Base):
+    __tablename__ = "analytics_article_views"
+    id = Column(Integer, primary_key=True, index=True)
+    article_id = Column(String(20), nullable=False)
+    title = Column(String(300), nullable=False)
+    category = Column(String(100), nullable=True)
+    author_name = Column(String(100), nullable=False)
+    view_count = Column(Integer, nullable=False)
+    rating_avg = Column(Float, nullable=True)
+    comment_count = Column(Integer, nullable=False)
+    bookmark_count = Column(Integer, nullable=False)
+    tags = Column(Text, nullable=True)
+    etl_run_at = Column(DateTime, server_default=func.now())
+
+
+class AnalyticsCategoryTrends(Base):
+    __tablename__ = "analytics_category_trends"
+    id = Column(Integer, primary_key=True, index=True)
+    month_year = Column(String(7), nullable=False)
+    category = Column(String(100), nullable=False)
+    article_count = Column(Integer, nullable=False)
+    total_views = Column(Integer, nullable=False)
+    avg_views_per_article = Column(Float, nullable=True)
+    avg_rating = Column(Float, nullable=True)
+    etl_run_at = Column(DateTime, server_default=func.now())
+
+
+class AnalyticsKeywordStats(Base):
+    __tablename__ = "analytics_keyword_stats"
+    id = Column(Integer, primary_key=True, index=True)
+    keyword = Column(String(100), nullable=False)
+    frequency = Column(Integer, nullable=False)
+    category = Column(String(100), nullable=True)
+    avg_views_for_keyword = Column(Float, nullable=True)
+    etl_run_at = Column(DateTime, server_default=func.now())
+
+
+class AnalyticsAuthorActivity(Base):
+    __tablename__ = "analytics_author_activity"
+    id = Column(Integer, primary_key=True, index=True)
+    author_id = Column(String(10), nullable=False)
+    author_name = Column(String(100), nullable=False)
+    total_articles = Column(Integer, nullable=False)
+    published_count = Column(Integer, nullable=False)
+    total_views = Column(Integer, nullable=False)
+    avg_views_per_article = Column(Float, nullable=True)
+    avg_rating = Column(Float, nullable=True)
+    total_comments = Column(Integer, nullable=False)
+    total_bookmarks = Column(Integer, nullable=False)
+    etl_run_at = Column(DateTime, server_default=func.now())

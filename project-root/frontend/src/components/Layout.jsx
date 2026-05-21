@@ -17,6 +17,7 @@ export default function Layout() {
     { to: '/approval', label: 'Approval Queue', icon: '✅', roles: ['admin', 'reviewer'] },
     { to: '/categories', label: 'Categories', icon: '🗂️', roles: ['admin'] },
     { to: '/users', label: 'User Management', icon: '👥', roles: ['admin'] },
+    { to: '/analytics', label: 'ETL Analytics', icon: '📈', roles: ['admin', 'reviewer'] },
   ].filter(item => !item.roles || item.roles.includes(user?.role))
 
   return (
@@ -54,7 +55,7 @@ export default function Layout() {
       <div style={{ flex: 1, display: 'flex', flexDirection: 'column', overflow: 'auto' }}>
         <header style={{ background: '#fff', borderBottom: '1px solid #e5e7eb', padding: '14px 28px' }}>
           <div style={{ fontSize: 18, fontWeight: 600, color: '#1a1f36' }}>Enterprise Knowledge Base Management System</div>
-          <div style={{ fontSize: 12, color: '#6b7280', marginTop: 2 }}>Phase 1 — Centralized Knowledge Repository</div>
+          <div style={{ fontSize: 12, color: '#6b7280', marginTop: 2 }}>Phase 1 & Phase 2 — Centralized Knowledge Repository with ETL Analytics</div>
         </header>
         <main style={{ padding: 28, flex: 1 }}>
           <Outlet />

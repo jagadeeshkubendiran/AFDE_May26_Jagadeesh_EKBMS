@@ -66,4 +66,10 @@ export const getMostViewed = () => api.get('/dashboard/most-viewed')
 export const getCategoryBreakdown = () => api.get('/dashboard/category-breakdown')
 export const getRecentArticles = () => api.get('/dashboard/recent-articles')
 
+// Analytics (ETL)
+export const getAnalyticsMostViewed = () => api.get('/analytics/most-viewed-articles')
+export const getAnalyticsCategoryTrends = () => api.get('/analytics/category-trends')
+export const getAnalyticsKeywordStats = () => api.get('/analytics/keyword-stats')
+export const getAnalyticsAuthorActivity = () => api.get('/analytics/author-activity')
+
 export default api
